@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <title>Would rather / Would prefer / Had better – Grammar practice</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: #f3f4f6;
+    }
+    h1 {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+    .top-bar {
+      margin-bottom: 15px;
+    }
+    .top-bar label {
+      font-weight: bold;
+      margin-right: 8px;
+    }
+    select {
+      padding: 6px 8px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+    .exercise {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 15px 18px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+      margin-bottom: 15px;
+    }
+    h2 {
+      font-size: 18px;
+      margin-top: 0;
+    }
+    .instructions {
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+    ol {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    .gap-input {
+      min-width: 200px;
+      padding: 3px 5px;
+      border-radius: 4px;
+      border: 1px solid #9ca3af;
+      font-size: 14px;
+    }
+    .word-box {
+      margin: 8px 0 12px 0;
+      font-size: 14px;
+      padding: 6px 8px;
+      background: #e5e7eb;
+      border-radius: 6px;
+    }
+    .mark-line {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    .controls {
+      margin-top: 15px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    button {
+      padding: 8px 14px;
+      font-size: 14px;
+      border-radius: 6px;
+      border: none;
+      cursor: pointer;
+      background: #2563eb;
+      color: #ffffff;
+    }
+    button.secondary {
+      background: #6b7280;
+    }
+    button.key {
+      background: #10b981;
+    }
+    .correct {
+      background: #c8f7c5 !important;
+      border-color: #52b45a !important;
+    }
+    .wrong {
+      background: #f7c5c5 !important;
+      border-color: #d9534f !important;
+    }
+    .solutionBox {
+      margin-top: 10px;
+      padding: 8px 10px;
+      background: #e0f2fe;
+      border-radius: 8px;
+      border: 1px solid #93c5fd;
+      font-size: 14px;
+      display: none;
+    }
+    .solutionBox h3 {
+      margin: 0 0 6px 0;
+      font-size: 15px;
+    }
+    .mc-select {
+      padding: 3px 5px;
+      border-radius: 4px;
+      border: 1px solid #9ca3af;
+      font-size: 14px;
+      margin: 0 2px;
+    }
+    #overallResult {
+      margin-top: 15px;
+      font-weight: bold;
+      font-size: 15px;
+    }
+    .dialog-block {
+      padding: 10px 12px;
+      margin: 10px 0;
+      border-radius: 8px;
+      background: #f9fafb;
+      border: 1px solid #e5e7eb;
+    }
+  </style>
+</head>
+<body>
+  <h1>Would rather / Would prefer / Had better – Grammar practice</h1>
+
+  <div class="top-bar">
+    <label for="exerciseSelect">Válaszd ki a feladatot:</label>
+    <select id="exerciseSelect">
+      <option value="ex1">1. Complete the sentences (would rather / would prefer / had better)</option>
+      <option value="ex2">2. Choose the correct answers (dialogues)</option>
+      <option value="ex3">3. Complete with would rather / would prefer / had better + verbs (10 items)</option>
+    </select>
+  </div>
+
+  <!-- EXERCISE 1 -->
+  <div id="ex1" class="exercise" data-type="gap-words">
+    <h2>1. Complete the sentences with would rather, would prefer or had better.</h2>
+    <p class="instructions">
+      Írd be a hiányzó szerkezetet: <strong>would rather / would prefer / had better</strong> (teljes alakban, pl. <em>had better</em>).
+    </p>
+    <ol>
+      <li>
+        I
+        <input type="text" class="gap-input" data-correct-options="had better">
+        submit my essay before I go to bed; tomorrow will be too late!
+      </li>
+      <li>
+        Sally
+        <input type="text" class="gap-input" data-correct-options="would prefer">
+        to go for a run later as she’s feeling a bit tired right now.
+      </li>
+      <li>
+        You
+        <input type="text" class="gap-input" data-correct-options="had better">
+        pack your suitcase; we’re going on holiday tomorrow!
+      </li>
+      <li>
+        We
+        <input type="text" class="gap-input" data-correct-options="would rather">
+        bring drinks than desserts to the picnic next weekend.
+      </li>
+      <li>
+        I
+        <input type="text" class="gap-input" data-correct-options="would rather">
+        you prepared Mum’s birthday meal as I’m not a very good cook.
+      </li>
+      <li>
+        We
+        <input type="text" class="gap-input" data-correct-options="would prefer">
+        to watch the new Avengers film than the new Disney film.
+      </li>
+      <li>
+        I
+        <input type="text" class="gap-input" data-correct-options="had better">
+        phone Grandma before I forget again!
+      </li>
+      <li>
+        They
+        <input type="text" class="gap-input" data-correct-options="would rather">
+        eat pizza than Chinese.
+      </li>
+      <li>
+        You
+        <input type="text" class="gap-input" data-correct-options="had better">
+        go to bed as you’ve got an early start in the morning.
+      </li>
+      <li>
+        I
+        <input type="text" class="gap-input" data-correct-options="would prefer">
+        to have breakfast later; I’m not hungry right now.
+      </li>
+    </ol>
+    <div class="mark-line">Mark: <span class="mark-value">0 / 10</span></div>
+    <button class="key">Megoldókulcs</button>
+    <div class="solutionBox">
+      <h3>Megoldókulcs – Feladat 1</h3>
+      <ol>
+        <li>had better</li>
+        <li>would prefer</li>
+        <li>had better</li>
+        <li>would rather</li>
+        <li>would rather</li>
+        <li>would prefer</li>
+        <li>had better</li>
+        <li>would rather</li>
+        <li>had better</li>
+        <li>would prefer</li>
+      </ol>
+    </div>
+  </div>
+
+  <!-- EXERCISE 2 – DIALOGUES, DROPDOWN -->
+  <div id="ex2" class="exercise" data-type="multiple-choice" style="display:none;">
+    <h2>2. Choose the correct answers to complete the dialogue.</h2>
+    <p class="instructions">
+      Válaszd ki a helyes szerkezetet minden helyen.
+    </p>
+
+    <div class="dialog-block">
+      <p><strong>Oti &amp; Jamie</strong></p>
+      <p>
+        Oti: We
+        <select class="mc-select" data-correct="had better">
+          <option value="">-- válassz --</option>
+          <option value="would rather">would rather</option>
+          <option value="had better">had better</option>
+        </select>
+        decide about where to go on holiday or it just won’t happen!
+      </p>
+      <p>
+        Jamie: Yes, you’re right! Hmmm. I think
+        <select class="mc-select" data-correct="i'd rather">
+          <option value="">-- válassz --</option>
+          <option value="i'd prefer">I’d prefer</option>
+          <option value="i'd rather">I’d rather</option>
+        </select>
+        go and lie on a beach for a week. Somewhere nice and hot!
+        <select class="mc-select" data-correct="i'd prefer not">
+          <option value="">-- válassz --</option>
+          <option value="i'd prefer not">I’d prefer not</option>
+          <option value="i'd rather not">I’d rather not</option>
+        </select>
+        to go to a city or anything boring like that!
+      </p>
+      <p>
+        Oti: I love cities! But
+        <select class="mc-select" data-correct="we'd better not">
+          <option value="">-- válassz --</option>
+          <option value="we'd better not">We’d better not</option>
+          <option value="we'd prefer not">We’d prefer not</option>
+        </select>
+        go to a city in August. It will be too hot!
+      </p>
+      <p>
+        Jamie: What about a holiday in Greece? There are lots of water sports and I know
+        <select class="mc-select" data-correct="you'd rather">
+          <option value="">-- válassz --</option>
+          <option value="you'd prefer">you’d prefer</option>
+          <option value="you'd rather">you’d rather</option>
+        </select>
+        go somewhere where you can do a lot of different activities.
+      </p>
+    </div>
+
+    <div class="dialog-block">
+      <p><strong>Ana &amp; Leo</strong></p>
+      <p>
+        Ana:
+        <select class="mc-select" data-correct="i'd rather not">
+          <option value="">-- válassz --</option>
+          <option value="i'd prefer not">I’d prefer not</option>
+          <option value="i'd rather not">I’d rather not</option>
+        </select>
+        go out to the cinema tonight. I’m really tired, so
+        <select class="mc-select" data-correct="i'd prefer">
+          <option value="">-- válassz --</option>
+          <option value="i'd prefer">I’d prefer</option>
+          <option value="i'd rather">I’d rather</option>
+        </select>
+        to stay at home tonight. Do you mind?
+      </p>
+      <p>
+        Leo: That’s fine. But I
+        <select class="mc-select" data-correct="had better">
+          <option value="">-- válassz --</option>
+          <option value="had better">had better</option>
+          <option value="would rather">would rather</option>
+        </select>
+        order the pizza now. I’m hungry and they always take ages.
+      </p>
+      <p>
+        Ana: Great! But
+        <select class="mc-select" data-correct="you'd better not">
+          <option value="">-- válassz --</option>
+          <option value="you'd better not">you’d better not</option>
+          <option value="you'd rather not">you’d rather not</option>
+        </select>
+        order pizza with pepperoni! You know I hate it!
+      </p>
+      <p>
+        Leo: OK! Actually – do you know what?
+        <select class="mc-select" data-correct="i'd rather">
+          <option value="">-- válassz --</option>
+          <option value="i'd rather">I’d rather</option>
+          <option value="i'd prefer">I’d prefer</option>
+        </select>
+        you ordered the pizza because you always choose the best mix of ingredients.
+      </p>
+      <p>Ana: OK. Pass me the phone.</p>
+    </div>
+
+    <div class="mark-line">Mark: <span class="mark-value">0 / 10</span></div>
+    <button class="key">Megoldókulcs</button>
+    <div class="solutionBox">
+      <h3>Megoldókulcs – Feladat 2</h3>
+      <ol>
+        <li>had better</li>
+        <li>I’d rather</li>
+        <li>I’d prefer not</li>
+        <li>We’d better not</li>
+        <li>you’d rather</li>
+        <li>I’d rather not</li>
+        <li>I’d prefer</li>
+        <li>had better</li>
+        <li>you’d better not</li>
+        <li>I’d rather</li>
+      </ol>
+    </div>
+  </div>
+
+  <!-- EXERCISE 3 – GAP + VERB BOX -->
+  <div id="ex3" class="exercise" data-type="gap-words" style="display:none;">
+    <h2>3. Complete the sentences with would rather, would prefer or had better and the verbs from the box.</h2>
+    <p class="instructions">
+      Írd be a megfelelő szerkezetet (<strong>would rather / would prefer / had better</strong>) <br>
+      + az igét a dobozból. Néha több jó megoldás is lehet – ezekből többet is elfogad a rendszer.
+    </p>
+    <div class="word-box">
+      have (x2) &nbsp;&nbsp; not eat &nbsp;&nbsp; not stay &nbsp;&nbsp; play &nbsp;&nbsp; study &nbsp;&nbsp;
+      leave &nbsp;&nbsp; not move &nbsp;&nbsp; not write &nbsp;&nbsp; swim
+    </div>
+    <ol>
+      <li>
+        You
+        <input type="text" class="gap-input"
+               data-correct-options="had better not stay,would rather not stay">
+        up late or you’ll be tired tomorrow.
+      </li>
+      <li>
+        I’m not sure which T-shirt to get for Amy’s birthday. Hmmm. I think she
+        <input type="text" class="gap-input"
+               data-correct-options="would rather have,would prefer to have">
+        the pink one.
+      </li>
+      <li>
+        Frank
+        <input type="text" class="gap-input"
+               data-correct-options="had better study">
+        for this exam or he’ll fail it again.
+      </li>
+      <li>
+        I
+        <input type="text" class="gap-input"
+               data-correct-options="would rather not eat,would prefer not to eat">
+        lunch at that café; the food wasn’t very good last time.
+      </li>
+      <li>
+        Jack
+        <input type="text" class="gap-input"
+               data-correct-options="would rather play,would prefer to play">
+        tennis than go for a run.
+      </li>
+      <li>
+        I
+        <input type="text" class="gap-input"
+               data-correct-options="would rather swim,would prefer to swim">
+        in the sea now and get an ice cream after that. Is that OK with you too?
+      </li>
+      <li>
+        He
+        <input type="text" class="gap-input"
+               data-correct-options="had better not move">
+        his injured leg or it won’t get better.
+      </li>
+      <li>
+        We
+        <input type="text" class="gap-input"
+               data-correct-options="had better leave">
+        now or we’ll be late for our flight.
+      </li>
+      <li>
+        Susi eats fish, but she
+        <input type="text" class="gap-input"
+               data-correct-options="would rather have,would prefer to have">
+        the chicken dish.
+      </li>
+      <li>
+        Clare
+        <input type="text" class="gap-input"
+               data-correct-options="would rather not write,would prefer not to write">
+        her essay by hand, so can she use the laptop now?
+      </li>
+    </ol>
+    <div class="mark-line">Mark: <span class="mark-value">0 / 10</span></div>
+    <button class="key">Megoldókulcs</button>
+    <div class="solutionBox">
+      <h3>Megoldókulcs – Feladat 3</h3>
+      <ol>
+        <li>had better not stay / would rather not stay</li>
+        <li>would rather have / would prefer to have</li>
+        <li>had better study</li>
+        <li>would rather not eat / would prefer not to eat</li>
+        <li>would rather play / would prefer to play</li>
+        <li>would rather swim / would prefer to swim</li>
+        <li>had better not move</li>
+        <li>had better leave</li>
+        <li>would rather have / would prefer to have</li>
+        <li>would rather not write / would prefer not to write</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button id="checkBtn">Ellenőrzés (aktuális feladat)</button>
+    <button id="resetBtn" class="secondary">Újrakezdés (aktuális feladat)</button>
+  </div>
+
+  <div id="overallResult">Total: 0 / 30 (0%)</div>
+
+  <script>
+    const exerciseSelect = document.getElementById('exerciseSelect');
+    const exercises = document.querySelectorAll('.exercise');
+    const checkBtn = document.getElementById('checkBtn');
+    const resetBtn = document.getElementById('resetBtn');
+    const overallResult = document.getElementById('overallResult');
+
+    function getCurrentExercise() {
+      const id = exerciseSelect.value;
+      return document.getElementById(id);
+    }
+
+    function normalize(str) {
+      return str.trim().toLowerCase().replace(/\s+/g, ' ');
+    }
+
+    function updateOverall() {
+      let totalScore = 0;
+      let totalMax = 0;
+      exercises.forEach(ex => {
+        const markSpan = ex.querySelector('.mark-value');
+        if (!markSpan) return;
+        const text = markSpan.textContent.trim();
+        const parts = text.split('/');
+        const sc = parseInt(parts[0], 10) || 0;
+        const mx = parseInt(parts[1], 10) || 0;
+        totalScore += sc;
+        totalMax += mx;
+      });
+      const percent = totalMax ? Math.round((totalScore / totalMax) * 100) : 0;
+      overallResult.textContent = `Total: ${totalScore} / ${totalMax} (${percent}%)`;
+    }
+
+    // Feladatsor váltás
+    exerciseSelect.addEventListener('change', () => {
+      const selectedId = exerciseSelect.value;
+      exercises.forEach(ex => {
+        ex.style.display = (ex.id === selectedId) ? 'block' : 'none';
+      });
+    });
+
+    // Ellenőrzés – aktuális feladat
+    checkBtn.addEventListener('click', () => {
+      const current = getCurrentExercise();
+      const type = current.getAttribute('data-type');
+      const markSpan = current.querySelector('.mark-value');
+      let score = 0;
+      let max = 0;
+
+      if (type === 'gap-words') {
+        const inputs = current.querySelectorAll('.gap-input');
+        max = inputs.length;
+        inputs.forEach(input => {
+          const correctOptions = input
+            .getAttribute('data-correct-options')
+            .split(',')
+            .map(o => normalize(o));
+          const user = normalize(input.value);
+          input.classList.remove('correct', 'wrong');
+          if (user && correctOptions.includes(user)) {
+            input.classList.add('correct');
+            score++;
+          } else if (user) {
+            input.classList.add('wrong');
+          }
+        });
+      } else if (type === 'multiple-choice') {
+        const selects = current.querySelectorAll('.mc-select');
+        max = selects.length;
+        selects.forEach(sel => {
+          const correct = normalize(sel.getAttribute('data-correct'));
+          const val = normalize(sel.value);
+          sel.classList.remove('correct', 'wrong');
+          if (val) {
+            if (val === correct) {
+              sel.classList.add('correct');
+              score++;
+            } else {
+              sel.classList.add('wrong');
+            }
+          }
+        });
+      }
+
+      markSpan.textContent = `${score} / ${max}`;
+      updateOverall();
+    });
+
+    // Reset – aktuális feladat
+    resetBtn.addEventListener('click', () => {
+      const current = getCurrentExercise();
+      const type = current.getAttribute('data-type');
+      const markSpan = current.querySelector('.mark-value');
+
+      if (type === 'gap-words') {
+        const inputs = current.querySelectorAll('.gap-input');
+        const max = inputs.length;
+        markSpan.textContent = `0 / ${max}`;
+        inputs.forEach(input => {
+          input.value = '';
+          input.classList.remove('correct', 'wrong');
+        });
+      } else if (type === 'multiple-choice') {
+        const selects = current.querySelectorAll('.mc-select');
+        const max = selects.length;
+        markSpan.textContent = `0 / ${max}`;
+        selects.forEach(sel => {
+          sel.value = '';
+          sel.classList.remove('correct', 'wrong');
+        });
+      }
+
+      const box = current.querySelector('.solutionBox');
+      if (box) box.style.display = 'none';
+
+      updateOverall();
+    });
+
+    // Megoldókulcs gombok
+    const keyButtons = document.querySelectorAll('.key');
+    keyButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const ex = btn.closest('.exercise');
+        const box = ex.querySelector('.solutionBox');
+        if (!box) return;
+        box.style.display =
+          (box.style.display === 'none' || box.style.display === '') ? 'block' : 'none';
+      });
+    });
+
+    // Induláskor: csak az első feladat látszódjon
+    exerciseSelect.dispatchEvent(new Event('change'));
+    updateOverall();
+  </script>
+</body>
+</html>
